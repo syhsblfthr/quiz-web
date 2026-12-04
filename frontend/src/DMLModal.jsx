@@ -67,7 +67,7 @@ function DMLModal({ setState, id, type, title = '', description = '', priority =
 					'id': id,
 					'title': _title,
 					'description': _description,
-					'priority': _priority,
+					'priority': _priority.toLowerCase(),
 					'status': _status,
 					'deadline': _deadline
 				})

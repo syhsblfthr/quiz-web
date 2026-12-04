@@ -15,8 +15,6 @@ function View() {
 	const [openDeleteModal, setOpenDeleteModal] = useState(false)
 	const [portal, setPortal] = useState(null)
 
-	console.log(data.deadline)
-
 	useEffect(() => {
 		(async () => {
 			const r = await fetch(`http://localhost:4000/api/todos/${id}`)

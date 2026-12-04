@@ -45,11 +45,11 @@ app.post('/api/todos', async (req, res) => {
 app.put('/api/todos/:id', async (req, res) => {
 	await pg_pool.query(`
 		UPDATE todos
-		SET title = ${req.body.title},
-			description = ${req.body.description},
-			priority = ${req.body.priority},
-			status = ${req.body.status},
-			deadline = ${req.body.deadline}
+		SET title = \'${req.body.title}\',
+			description = \'${req.body.description}\',
+			priority = \'${req.body.priority}\',
+			status = \'${req.body.status}\',
+			deadline = \'${req.body.deadline}\'
 		WHERE
 			id = ${req.params.id}
 	`);
